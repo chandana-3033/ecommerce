@@ -2,21 +2,18 @@
 session_start();
 include 'includes/db.php';
 
-if(!isset($_GET['id']))
-{
+if (!isset($_GET['id'])) {
     header("Location: products.php");
     exit();
 }
 
-$product_id = $_GET['id'];
+$id = $_GET['id'];
 
-$sql = "SELECT * FROM products WHERE product_id='$product_id'";
+$sql = "SELECT * FROM products WHERE product_id='$id'";
 $result = $conn->query($sql);
 
-if($result->num_rows == 0)
-{
-    echo "Product not found!";
-    exit();
+if ($result->num_rows == 0) {
+    die("Product not found!");
 }
 
 $row = $result->fetch_assoc();
@@ -25,17 +22,59 @@ $row = $result->fetch_assoc();
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/product-details.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+
+
+<link rel="stylesheet" href="css/mobile.css">
+<title>Product Details</title>
+    
+
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<style>
 
-<title><?php echo $row['product_name']; ?></title>
+body{
+    background:#f4f4f4;
+}
 
-<link rel="stylesheet" href="css/product-details.css">
+.product-box{
+    margin-top:40px;
+    background:#fff;
+    border-radius:10px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.product-image{
+    width:100%;
+    height:400px;
+    object-fit:contain;
+}
+
+.price{
+    font-size:30px;
+    color:#28a745;
+    font-weight:bold;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.stock{
+    font-weight:bold;
+}
+
+.qty{
+    width:80px;
+}
+
+</style>
 
 </head>
 
@@ -43,171 +82,42 @@ $row = $result->fetch_assoc();
 
 <div class="container">
 
-<div class="left">
+<div class="product-box">
 
-<img class="main-image"
-src="images/<?php echo $row['image1']; ?>">
+<div class="row">
 
-<div class="gallery">
+<div class="col-md-5 text-center">
 
-<?php if($row['image1']){ ?>
-<img src="images/<?php echo $row['image1']; ?>">
-<?php } ?>
-
-<?php if($row['image2']){ ?>
-<img src="images/<?php echo $row['image2']; ?>">
-<?php } ?>
-
-<?php if($row['image3']){ ?>
-<img src="images/<?php echo $row['image3']; ?>">
-<?php } ?>
+<img src="images/<?php echo $row['image1']; ?>" class="product-image">
 
 </div>
 
-</div>
+<div class="col-md-7">
 
-<div class="right">
+<h2><?php echo $row['product_name']; ?></h2>
 
-<h1><?php echo $row['product_name']; ?></h1>
-
-<h2><?php echo $row['brand']; ?></h2>
+<h5 class="text-secondary"><?php echo $row['brand']; ?></h5>
 
 <p>
 
-<?php echo $row['description']; ?>
+⭐⭐⭐⭐☆
 
 </p>
 
-<h3>
+<p class="price">
 
-Price :
-₹ <?php echo $row['price']; ?>
-
-</h3>
-
-<h3>
-
-Discount :
-<?php echo $row['discount']; ?> %
-
-</h3>
-
-<h3>
-
-Rating :
-⭐ <?php echo $row['rating']; ?>
-
-</h3>
-
-<h3>
-
-Stock :
-<?php echo $row['stock']; ?>
-
-</h3>
-
-<h3>
-
-Status :
-<?php echo $row['status']; ?>
-
-</h3>
-
-<br>
-<a href="add_to_cart.php?id=<?php echo $row['product_id']; ?>">
-<button>Add To Cart</button>
-</a>
-
-<a href="wishlist.php?id=<?php echo $row['product_id']; ?>">
-<button>Wishlist</button>
-</a>
-
-<br><br>
-
-<a href="products.php">
-
-<button>Back To Products</button>
-
-</a>
-
-<br><br>
-
-<hr>
-
-<h2>⭐ Write a Review</h2>
-
-<form action="add_review.php" method="POST">
-
-<input type="hidden"
-name="product_id"
-value="<?php echo $product_id; ?>">
-
-<label>Rating</label>
-
-<select name="rating" class="form-control" required>
-
-<option value="">Select Rating</option>
-<option value="5">⭐⭐⭐⭐⭐</option>
-<option value="4">⭐⭐⭐⭐</option>
-<option value="3">⭐⭐⭐</option>
-<option value="2">⭐⭐</option>
-<option value="1">⭐</option>
-
-</select>
-
-<br>
-
-<label>Your Review</label>
-
-<textarea
-name="review"
-class="form-control"
-rows="4"
-required></textarea>
-
-<br>
-
-<button type="submit" class="btn btn-primary">
-
-Submit Review
-
-</button>
-
-</form>
-
-<hr>
-
-<h2>Customer Reviews</h2>
+₹<?php echo $row['price']; ?>
 
 <?php
-
-$review_sql = "SELECT reviews.*, users.full_name
-               FROM reviews
-               JOIN users
-               ON reviews.user_id = users.user_id
-               WHERE product_id='$product_id'
-               ORDER BY review_date DESC";
-
-$review_result = $conn->query($review_sql);
-
-if($review_result->num_rows > 0)
-{
-    while($review = $review_result->fetch_assoc())
-    {
+if($row['discount']>0){
+$old=$row['price']+($row['price']*$row['discount']/100);
 ?>
 
-<div class="card mt-3">
-
-<div class="card-body">
-
-<h5><?php echo $review['full_name']; ?></h5>
-
-<p>
+<span class="old-price">
+₹<?php echo number_format($old,2); ?>
+</span>
 
 <?php
-for($i=1; $i<=$review['rating']; $i++)
-{
-    echo "⭐";
 }
 ?>
 
@@ -215,33 +125,62 @@ for($i=1; $i<=$review['rating']; $i++)
 
 <p>
 
-<?php echo $review['review']; ?>
+<b>Discount:</b>
+
+<?php echo $row['discount']; ?>%
 
 </p>
 
-<small>
-
-<?php echo $review['review_date']; ?>
-
-</small>
-
-</div>
-
-</div>
+<p class="stock">
 
 <?php
-    }
+
+if($row['stock']>0)
+{
+echo "<span class='text-success'>Available</span>";
 }
 else
 {
-    echo "<p>No reviews available.</p>";
+echo "<span class='text-danger'>Out Of Stock</span>";
 }
+
 ?>
+
+</p>
+
+<div class="mb-3">
+
+<label>Quantity</label>
+
+<input type="number" value="1" min="1" class="form-control qty">
+
+</div>
+
+<a href="add_to_cart.php?id=<?php echo $row['product_id']; ?>" class="btn btn-primary">
+Add To Cart
+</a>
+
+<a href="checkout.php?id=<?php echo $row['product_id']; ?>" class="btn btn-success">
+Buy Now
+</a>
+
+<hr>
+
+<h4>Description</h4>
+
+<p>
+
+<?php echo nl2br($row['description']); ?>
+
+</p>
+
+</div>
+
+</div>
 
 </div>
 
 </div>
 
 </body>
-
 </html>

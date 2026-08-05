@@ -1,5 +1,24 @@
+:root{
+
+--primary:#ff7b00;
+--primary-dark:#ff5500;
+--dark:#111111;
+--dark2:#1b1b1b;
+--light:#f8f8f8;
+--white:#ffffff;
+--shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+
 body{
-    background:#f8f9fa;
+
+background:linear-gradient(135deg,#000000,#111111,#222222);
+
+color:white;
+
+font-family:'Segoe UI',sans-serif;
+
 }
 
 .card{

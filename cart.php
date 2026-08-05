@@ -25,12 +25,15 @@ $total = 0;
 <html>
 <head>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <title>Shopping Cart</title>
 
 <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/theme.css">
 
 </head>
 
@@ -38,7 +41,9 @@ $total = 0;
 
 <h1 align="center">Shopping Cart</h1>
 
-<table border="1" width="90%" align="center" cellpadding="10">
+<div class="table-responsive">
+
+<table class="table table-dark table-bordered table-hover align-middle">
 
 <tr>
 
@@ -131,6 +136,7 @@ Remove
 </tr>
 
 </table>
+    </div>
 
 <br>
 

@@ -1,11 +1,27 @@
-body{
+:root{
 
-margin:0;
-padding:0;
-font-family:Arial;
-background:#f5f5f5;
+--primary:#ff7b00;
+--primary-dark:#ff5500;
+--dark:#111111;
+--dark2:#1b1b1b;
+--light:#f8f8f8;
+--white:#ffffff;
+--shadow:0 12px 30px rgba(0,0,0,.35);
 
 }
+
+
+body{
+
+background:linear-gradient(135deg,#000000,#111111,#222222);
+
+color:white;
+
+font-family:'Segoe UI',sans-serif;
+
+}
+
+
 
 .container{
 

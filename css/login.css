@@ -1,0 +1,374 @@
+/* ==============================
+   SMARTSHOP LOGIN
+   RESPONSIVE BLACK + ORANGE
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 500px;
+    
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f4f4;
+    color: #111;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.shop-header {
+    width: 100%;
+max-width: 500px;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.shop-header i {
+    display: block;
+    color: #ff8800;
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.shop-header h1 {
+    color: white;
+    font-size: 42px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.shop-header p {
+    color: #ddd;
+    font-size: 18px;
+    margin: 8px 0 0;
+}
+
+
+/* ==============================
+   LOGIN AREA
+============================== */
+
+.login-container {
+    width: 100%;
+    max-width: 500px;
+
+    min-height: calc(100vh - 190px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+
+/* ==============================
+   LOGIN CARD
+============================== */
+
+.login-box {
+    width: 100%;
+max-width: 500px;
+    
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    border: 1px solid #ddd;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ==============================
+   CART
+============================== */
+
+.cart-icon {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.cart-icon i {
+    color: #ff8800;
+    font-size: 65px;
+}
+
+
+/* ==============================
+   TITLE
+============================== */
+
+.login-box h2 {
+    text-align: center;
+
+    color: #111;
+
+    font-size: 30px;
+
+    margin-bottom: 30px;
+
+    font-weight: 700;
+}
+
+
+/* ==============================
+   FORM
+============================== */
+
+.form-group {
+    
+    width: 100%;
+max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    color: #111;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+max-width: 500px;
+
+    height: 52px;
+
+    padding: 12px 15px;
+
+    background: white;
+
+    color: #111;
+
+    border: 1px solid #ccc;
+
+    border-radius: 7px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #ff8800;
+
+    box-shadow: 0 0 0 3px rgba(255, 136, 0, 0.15);
+}
+
+
+/* ==============================
+   LOGIN BUTTON
+============================== */
+
+.btn-login {
+    width: 100%;
+max-width: 500px;
+
+    height: 52px;
+
+    margin-top: 8px;
+
+    background: #ff8800;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background: #ff6600;
+}
+
+
+/* ==============================
+   REGISTER
+============================== */
+
+.register-text {
+    text-align: center;
+
+    color: #333;
+
+    margin-top: 25px;
+
+    font-size: 16px;
+}
+
+.register-text a {
+    color: #ff8800;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        width: 100%;
+max-width: 500px;
+        overflow-x: hidden;
+    }
+
+    /* Header stays same design */
+
+    .shop-header {
+        padding: 25px 15px;
+    }
+
+    .shop-header i {
+        font-size: 40px;
+    }
+
+    .shop-header h1 {
+        font-size: 32px;
+    }
+
+    .shop-header p {
+        font-size: 16px;
+    }
+
+
+    /* Login area */
+
+    .login-container {
+        width: 100%;
+max-width: 500px;
+
+        min-height: calc(100vh - 160px);
+
+        padding: 25px 15px;
+
+        align-items: center;
+    }
+
+
+    /* Login card */
+
+    .login-box {
+        width: 100%;
+max-width: 500px;
+
+        
+
+        padding: 30px 20px;
+
+        border-radius: 12px;
+    }
+
+
+    /* Cart */
+
+    .cart-icon i {
+        font-size: 55px;
+    }
+
+
+    /* Heading */
+
+    .login-box h2 {
+        font-size: 26px;
+
+        margin-bottom: 25px;
+    }
+
+
+    /* Labels */
+
+    .form-group label {
+        font-size: 16px;
+    }
+
+
+    /* Inputs */
+
+    .form-group input {
+        width: 100%;
+max-width: 500px;
+
+        height: 50px;
+
+        font-size: 16px;
+    }
+
+
+    /* Button */
+
+    .btn-login {
+        width: 100%;
+max-width: 500px;
+
+        height: 50px;
+
+        font-size: 17px;
+    }
+
+
+    /* Register */
+
+    .register-text {
+        font-size: 15px;
+
+        line-height: 1.5;
+    }
+}
+
+
+/* ==============================
+   VERY SMALL PHONES
+============================== */
+
+@media screen and (max-width: 380px) {
+
+    .shop-header h1 {
+        font-size: 28px;
+    }
+
+    .shop-header p {
+        font-size: 14px;
+    }
+
+    .login-box {
+        padding: 25px 15px;
+    }
+
+    .login-box h2 {
+        font-size: 23px;
+    }
+}

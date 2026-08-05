@@ -1,0 +1,25 @@
+body{
+    background:#f8f9fa;
+}
+
+.card{
+    transition:0.4s;
+    border-radius:15px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.navbar-brand{
+    font-size:28px;
+}
+
+footer{
+    margin-top:50px;
+}
+
+.btn{
+    border-radius:20px;
+}
