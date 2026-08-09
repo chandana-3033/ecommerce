@@ -1,0 +1,216 @@
+/* ==============================
+   SMARTSHOP BLACK + ORANGE THEME
+================================= */
+
+:root{
+
+--primary:#ff6b00;
+--primary-dark:#e65100;
+--secondary:#1a1a1a;
+--background:#111111;
+--card:#222222;
+--text:#ffffff;
+--light:#f5f5f5;
+--border:#444444;
+
+}
+
+/* Body */
+
+body{
+
+background:var(--background);
+
+color:var(--text);
+
+font-family:'Segoe UI',sans-serif;
+
+}
+
+/* Navbar */
+
+.navbar{
+
+background:var(--secondary)!important;
+
+}
+
+.navbar-brand{
+
+color:var(--primary)!important;
+
+font-size:30px;
+
+font-weight:bold;
+
+}
+
+.nav-link{
+
+color:white!important;
+
+font-weight:600;
+
+}
+
+.nav-link:hover{
+
+color:var(--primary)!important;
+
+}
+
+/* Buttons */
+
+.btn-primary{
+
+background:var(--primary);
+
+border:none;
+
+}
+
+.btn-primary:hover{
+
+background:var(--primary-dark);
+
+}
+
+.btn-success{
+
+background:#ff6b00;
+
+border:none;
+
+}
+
+.btn-success:hover{
+
+background:#e65100;
+
+}
+
+/* Cards */
+
+.card{
+
+background:var(--card);
+
+color:white;
+
+border-radius:15px;
+
+border:none;
+
+box-shadow:0 10px 20px rgba(0,0,0,.4);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+/* Tables */
+
+.table{
+
+background:#222;
+
+color:white;
+
+}
+
+.table th{
+
+background:#ff6b00;
+
+color:white;
+
+}
+
+.table td{
+
+border-color:#555;
+
+}
+
+/* Forms */
+
+.form-control{
+
+background:#2d2d2d;
+
+color:white;
+
+border:1px solid #555;
+
+}
+
+.form-control:focus{
+
+background:#2d2d2d;
+
+color:white;
+
+border-color:#ff6b00;
+
+box-shadow:0 0 10px rgba(255,107,0,.5);
+
+}
+
+/* Footer */
+
+footer{
+
+background:#000;
+
+color:white;
+
+padding:30px;
+
+text-align:center;
+
+margin-top:40px;
+
+}
+
+/* Product Images */
+
+img{
+
+border-radius:12px;
+
+}
+
+/* Headings */
+
+h1,h2,h3,h4{
+
+color:#ff6b00;
+
+}
+
+/* Badges */
+
+.badge{
+
+background:#ff6b00;
+
+}
+
+/* Links */
+
+a{
+
+text-decoration:none;
+
+}
+
+a:hover{
+
+color:#ff6b00;
+
+}

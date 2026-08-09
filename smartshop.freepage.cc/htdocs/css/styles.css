@@ -1,0 +1,480 @@
+/* ==============================
+   BLACK + ORANGE SMARTSHOP THEME
+   ============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #000000;
+    color: #ffffff;
+}
+
+/* Main containers */
+.container {
+    background: #000000;
+    color: #ffffff;
+}
+
+/* ==============================
+   HEADER / NAVBAR
+   ============================== */
+
+header,
+.navbar,
+nav {
+    background: #0a0a0a !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid #ff7a00;
+}
+
+nav a,
+.navbar a {
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+nav a:hover,
+.navbar a:hover {
+    color: #ff7a00 !important;
+}
+
+/* Logo */
+.logo {
+    color: #ff7a00 !important;
+}
+
+/* ==============================
+   BUTTONS
+   ============================== */
+
+button,
+.btn,
+input[type="submit"],
+input[type="button"] {
+    background: #ff7a00;
+    color: #000000;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: #ff9500;
+    color: #000000;
+    transform: translateY(-1px);
+}
+
+/* ==============================
+   HEADINGS
+   ============================== */
+
+h1,
+h2,
+h3 {
+    color: #ffffff;
+}
+
+h1 span,
+h2 span,
+h3 span {
+    color: #ff7a00;
+}
+
+/* ==============================
+   HOME PAGE
+   ============================== */
+
+.hero,
+.banner {
+    background: #111111;
+    border: 1px solid #ff7a00;
+    border-radius: 10px;
+}
+
+.hero h1,
+.banner h1 {
+    color: #ffffff;
+}
+
+.hero p,
+.banner p {
+    color: #dddddd;
+}
+
+/* ==============================
+   CATEGORY SECTION
+   ============================== */
+
+.categories {
+    background: #000000;
+    color: #ffffff;
+}
+
+.categories h2 {
+    color: #ffffff;
+}
+
+.categories h2 span {
+    color: #ff7a00;
+}
+
+/* Category cards */
+.category-card {
+    background: #111111;
+    border: 1px solid #ff7a00;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(255, 122, 0, 0.45);
+}
+
+.category-card h3 {
+    color: #ffffff;
+}
+
+.category-card p {
+    color: #cccccc;
+}
+
+/* ==============================
+   PRODUCT CARDS
+   ============================== */
+
+.product-card {
+    background: #111111 !important;
+    color: #ffffff !important;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    border-color: #ff7a00;
+    box-shadow: 0 0 15px rgba(255, 122, 0, 0.35);
+    transform: translateY(-4px);
+}
+
+.product-card h3,
+.product-card h4 {
+    color: #ffffff;
+}
+
+.product-card p {
+    color: #cccccc;
+}
+
+.price {
+    color: #ff7a00 !important;
+    font-weight: bold;
+}
+
+/* ==============================
+   LOGIN / REGISTER
+   ============================== */
+
+.login-container,
+.register-container {
+    background: #111111;
+    color: #ffffff;
+    border: 1px solid #ff7a00;
+    border-radius: 10px;
+}
+
+.login-container h2,
+.register-container h2 {
+    color: #ff7a00;
+}
+
+input,
+select,
+textarea {
+    background: #1a1a1a;
+    color: #ffffff;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ff7a00;
+    box-shadow: 0 0 5px rgba(255, 122, 0, 0.4);
+}
+
+label {
+    color: #ffffff;
+}
+
+/* ==============================
+   CART
+   ============================== */
+
+.cart-container {
+    background: #000000;
+    color: #ffffff;
+}
+
+.cart-item {
+    background: #111111;
+    border: 1px solid #333333;
+}
+
+.cart-item:hover {
+    border-color: #ff7a00;
+}
+
+.cart-total {
+    color: #ff7a00;
+    font-weight: bold;
+}
+
+/* ==============================
+   CHECKOUT
+   ============================== */
+
+.checkout-container {
+    background: #111111;
+    color: #ffffff;
+    border: 1px solid #333333;
+}
+
+.checkout-container h2,
+.checkout-container h3 {
+    color: #ff7a00;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+
+footer {
+    background: #080808 !important;
+    color: #cccccc !important;
+    border-top: 1px solid #ff7a00;
+}
+
+footer a {
+    color: #ff7a00 !important;
+}
+
+footer a:hover {
+    color: #ffffff !important;
+}
+
+/* ==============================
+   LINKS
+   ============================== */
+
+a {
+    color: #ff7a00;
+}
+
+a:hover {
+    color: #ff9500;
+}
+
+/* ==============================
+   ALERTS
+   ============================== */
+
+.success {
+    background: #111111;
+    color: #ff7a00;
+    border: 1px solid #ff7a00;
+}
+
+.error {
+    background: #1a0000;
+    color: #ff5555;
+    border: 1px solid #ff5555;
+}
+
+/* ==============================
+   MOBILE
+   ============================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .category-card,
+    .product-card {
+        width: 100%;
+    }
+
+    nav {
+        padding: 10px;
+    }
+}
+body {
+    background: black !important;
+    color: white !important;
+}
+
+h1, h2, h3 {
+    color: orange !important;
+}
+/* =========================================
+   SMARTSHOP BLACK + ORANGE THEME
+   PUT THIS AT THE VERY END OF style.css
+   ========================================= */
+
+html,
+body {
+    background: #000000 !important;
+    color: #ffffff !important;
+}
+
+/* Main page sections */
+main,
+section,
+.container,
+.content,
+.home,
+.products-section,
+.featured-products {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+/* All headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #ffffff !important;
+}
+
+/* Orange headings/details */
+.product-card h3,
+.product-card h4,
+.product h3,
+.product h4,
+.card h3,
+.card h4 {
+    color: #ff7900 !important;
+}
+
+/* Product cards */
+.product-card,
+.product,
+.card {
+    background: #111111 !important;
+    color: #ffffff !important;
+    border: 1px solid #ff7900 !important;
+    border-radius: 12px !important;
+}
+
+/* Product descriptions */
+.product-card p,
+.product p,
+.card p {
+    color: #dddddd !important;
+}
+
+/* Prices */
+.price,
+.product-price,
+.product-card .price {
+    color: #00a651 !important;
+}
+
+/* Buttons */
+button,
+.btn,
+a.btn,
+input[type="submit"] {
+    background: #ff7900 !important;
+    color: #000000 !important;
+    border: none !important;
+    font-weight: bold;
+}
+
+button:hover,
+.btn:hover,
+a.btn:hover {
+    background: #ff9500 !important;
+    color: #000000 !important;
+}
+
+/* Category cards */
+.category-card,
+.category,
+.categories .card {
+    background: #111111 !important;
+    color: #ffffff !important;
+    border: 1px solid #ff7900 !important;
+}
+
+/* Category names */
+.category-card h2,
+.category-card h3,
+.category h2,
+.category h3 {
+    color: #ffffff !important;
+}
+
+/* Featured products title */
+.featured-products h2,
+.featured h2 {
+    color: #ffffff !important;
+}
+
+/* Orange highlights */
+.orange,
+.highlight,
+span.orange {
+    color: #ff7900 !important;
+}
+
+/* Links */
+a {
+    color: #ff7900;
+}
+
+a:hover {
+    color: #ff9500;
+}
+
+/* Forms */
+input,
+select,
+textarea {
+    background: #1a1a1a !important;
+    color: #ffffff !important;
+    border: 1px solid #555555 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #ff7900 !important;
+}
+
+/* Footer */
+footer {
+    background: #080808 !important;
+    color: #ffffff !important;
+    border-top: 1px solid #ff7900 !important;
+}

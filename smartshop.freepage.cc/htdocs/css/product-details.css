@@ -1,0 +1,245 @@
+:root{
+
+--primary:#ff7b00;
+--primary-dark:#ff5500;
+--dark:#111111;
+--dark2:#1b1b1b;
+--light:#f8f8f8;
+--white:#ffffff;
+--shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+
+/* Page */
+
+body{
+
+background:linear-gradient(135deg,#000000,#111111,#222222);
+
+color:white;
+
+font-family:'Segoe UI',sans-serif;
+
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+    padding:30px;
+}
+
+/* Main Layout */
+.left{
+    width:35%;
+    float:left;
+}
+
+.right{
+    width:60%;
+    float:right;
+}
+
+/* Main Product Image */
+.main-image{
+    width:280px;
+    height:280px;
+}
+.gallery{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.gallery img{
+    width:60px;
+    height:60px;
+}
+
+/* Product Name */
+.right h1{
+    font-size:30px;
+}
+
+/* Brand */
+.right h2{
+    font-size:24px;
+    color:#555;
+}
+
+/* Product Details */
+.right h3{
+    font-size:20px;
+    margin-top:12px;
+}
+
+/* Description */
+.right p{
+    font-size:16px;
+    color:#555;
+}
+
+/* Buttons */
+button{
+    width:180px;
+    font-size:16px;
+}
+
+button:hover{
+    transform:scale(1.05);
+    transition:.3s;
+}
+
+/* Review Form */
+form{
+    max-width:500px;
+}
+
+textarea{
+    width:100%;
+    height:120px;
+}
+
+select{
+    width:220px;
+}
+
+/* Review Cards */
+.card{
+    margin-top:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+}
+
+.card-body{
+    padding:20px;
+}
+
+/* Mobile Responsive */
+@media(max-width:992px){
+
+.left,
+.right{
+    width:100%;
+    float:none;
+}
+
+.main-image{
+    width:280px;
+    height:280px;
+}
+button{
+    width:100%;
+}
+}
+/* Product Details Main Layout */
+.product-details-container {
+    display: flex;
+    gap: 40px;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    margin: 30px auto;
+    width: 90%;
+}
+
+
+/* Product Card */
+.product-card {
+    width: 30%;
+    padding: 20px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+
+/* Review Section */
+.review-section {
+    width: 35%;
+    padding:20px;
+}
+
+.review-section h2 {
+    color:#0066ff;
+    font-size:35px;
+}
+
+.review-section textarea {
+    width:100%;
+    height:150px;
+    padding:15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+
+.review-section select {
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+}
+
+
+.review-section button {
+    background:#0066ff;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:10px;
+    font-size:18px;
+}
+
+
+/* Customer Reviews */
+.customer-reviews {
+    width:35%;
+    padding:20px;
+}
+
+
+.customer-reviews h2 {
+    color:#008000;
+    font-size:35px;
+}
+
+
+.review-box {
+    border-bottom:1px solid #ddd;
+    padding:15px 0;
+}
+
+
+.review-user {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+.stars {
+    color:#ffb000;
+    font-size:22px;
+    letter-spacing:3px;
+}
+
+
+/* Mobile Responsive */
+@media(max-width:900px){
+
+.product-details-container{
+    flex-direction:column;
+}
+
+.product-card,
+.review-section,
+.customer-reviews{
+    width:100%;
+}
+
+}

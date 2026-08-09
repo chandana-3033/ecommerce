@@ -1,0 +1,230 @@
+/* ================================
+   SMARTSHOP BLACK + ORANGE THEME
+   ================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: #000 !important;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #000 !important;
+    color: #fff !important;
+    font-family: Arial, sans-serif;
+}
+
+/* ALL MAIN SECTIONS */
+
+main,
+section,
+.container,
+.content {
+    background: #000 !important;
+    color: #fff !important;
+}
+
+/* HEADINGS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #fff !important;
+}
+
+/* ORANGE TEXT */
+
+.price,
+.product-price {
+    color: #ff7900 !important;
+}
+
+/* LINKS */
+
+a {
+    color: #ff7900;
+}
+
+a:hover {
+    color: #ff9500;
+}
+
+/* BUTTONS */
+
+button,
+.btn,
+input[type="submit"],
+input[type="button"] {
+    background: #ff7900 !important;
+    color: #000 !important;
+    border: none !important;
+    border-radius: 6px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover {
+    background: #ff9500 !important;
+}
+
+/* NAVBAR */
+
+header,
+nav,
+.navbar {
+    background: #080808 !important;
+    color: #fff !important;
+    border-bottom: 2px solid #ff7900;
+}
+
+header a,
+nav a,
+.navbar a {
+    color: #fff !important;
+}
+
+header a:hover,
+nav a:hover,
+.navbar a:hover {
+    color: #ff7900 !important;
+}
+
+/* LOGO */
+
+.logo {
+    color: #ff7900 !important;
+}
+
+/* =================================
+   CARDS
+   ================================= */
+
+/* Cover different possible card names */
+
+.card,
+.product,
+.product-card,
+.category-card,
+.product-item,
+.item {
+    background: #111 !important;
+    color: #fff !important;
+    border: 1px solid #ff7900 !important;
+    border-radius: 12px !important;
+}
+
+/* Card headings */
+
+.card h3,
+.card h4,
+.product h3,
+.product h4,
+.product-card h3,
+.product-card h4,
+.category-card h3,
+.category-card h4 {
+    color: #ff7900 !important;
+}
+
+/* Card text */
+
+.card p,
+.product p,
+.product-card p,
+.category-card p {
+    color: #ddd !important;
+}
+
+/* Card hover */
+
+.card:hover,
+.product:hover,
+.product-card:hover,
+.category-card:hover {
+    border-color: #ff9500 !important;
+    box-shadow: 0 0 15px rgba(255, 121, 0, 0.4);
+}
+
+/* =================================
+   IMAGES
+   ================================= */
+
+.card img,
+.product img,
+.product-card img,
+.category-card img {
+    max-width: 100%;
+}
+
+/* =================================
+   FORMS
+   ================================= */
+
+input,
+select,
+textarea {
+    background: #181818 !important;
+    color: #fff !important;
+    border: 1px solid #555 !important;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #ff7900 !important;
+    outline: none;
+}
+
+/* =================================
+   FOOTER
+   ================================= */
+
+footer {
+    background: #080808 !important;
+    color: #fff !important;
+    border-top: 2px solid #ff7900;
+}
+
+footer a {
+    color: #ff7900 !important;
+}
+
+/* =================================
+   CART / CHECKOUT
+   ================================= */
+
+.cart-container,
+.cart-item,
+.checkout-container {
+    background: #111 !important;
+    color: #fff !important;
+    border-color: #ff7900 !important;
+}
+
+/* =================================
+   MOBILE
+   ================================= */
+
+@media (max-width: 768px) {
+
+    body {
+        width: 100%;
+    }
+
+    .container {
+        width: 95%;
+        margin: auto;
+    }
+}

@@ -1,0 +1,179 @@
+:root{
+
+--primary:#ff7b00;
+--primary-dark:#ff5500;
+--dark:#111111;
+--dark2:#1b1b1b;
+--light:#f8f8f8;
+--white:#ffffff;
+--shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+
+
+/* ===========================
+   MOBILE RESPONSIVE DESIGN
+=========================== */
+
+@media (max-width:768px){
+
+
+    body{
+
+background:linear-gradient(135deg,#000000,#111111,#222222);
+
+color:white;
+
+font-family:'Segoe UI',sans-serif;
+
+}
+
+/* Container */
+
+.container,
+.container-fluid,
+.checkout-box{
+    width:100% !important;
+    padding:10px !important;
+    margin:auto;
+}
+
+/* Images */
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+/* Product Images */
+
+.product-img,
+.main-image{
+    width:100% !important;
+    height:auto !important;
+}
+
+/* Gallery */
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.gallery img{
+    width:80px;
+    height:80px;
+}
+
+/* Product Details */
+
+.left,
+.right{
+    width:100% !important;
+}
+
+.row{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.col,
+.col-md-3,
+.col-md-4,
+.col-md-5,
+.col-md-6,
+.col-md-8,
+.col-md-9,
+.col-lg-3,
+.col-lg-4,
+.col-lg-6,
+.col-lg-8,
+.col-lg-12{
+    width:100% !important;
+}
+
+/* Buttons */
+
+button,
+.btn{
+    width:100%;
+    margin-bottom:10px;
+}
+
+/* Tables */
+
+
+
+/* ===========================
+   Responsive Tables
+=========================== */
+
+.table-responsive{
+    width:100%;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:700px;
+}
+
+th,
+td{
+    white-space:nowrap;
+    padding:12px;
+    text-align:center;
+}
+/* Cards */
+
+.card{
+    margin-bottom:20px;
+}
+
+/* Titles */
+
+h1{
+    font-size:28px;
+}
+
+h2{
+    font-size:24px;
+}
+
+h3{
+    font-size:20px;
+}
+
+h4{
+    font-size:18px;
+}
+
+}
+
+/* Very Small Phones */
+
+@media (max-width:480px){
+
+body{
+    font-size:15px;
+}
+
+.checkout-title{
+    font-size:25px;
+}
+
+.section-title{
+    font-size:22px;
+}
+
+.product-img{
+    width:90px;
+    height:90px;
+}
+
+}
